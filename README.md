@@ -1,5 +1,7 @@
 # Bright Data AI Research Agent 🍋
 
+> **A MattVidPro project.** Built for the [MattVidPro YouTube channel](https://www.youtube.com/@MattVidPro), where Matt covers AI tools.
+
 An autonomous AI Research Agent that performs web searches (SERP), scrapes page content, and synthesizes answers using LLMs. Features a "basic" fast mode and a "deep discovery" mode for complex topics, all wrapped in a fresh Lemon-Themed Web GUI.
 
 ## Features
